@@ -1,0 +1,5 @@
+product_id,product_name,description,price,category
+101,Cordless Drill,"A lightweight, battery-powered drill perfect for home DIY tasks. Includes a charger and two bits.",49.99,Tools
+102,LED Ceiling Light,Energy-efficient LED light fixture suitable for bedrooms and kitchens. Easy to install.,24.99,Lighting
+103,Garden Hose,"Flexible, durable garden hose with spray nozzle. Ideal for watering plants and cleaning patios.",19.99,Garden
+104,Smart Thermostat,Wi-Fi enabled smart thermostat compatible with Alexa and Google Assistant. Saves energy with smart scheduling.,129.99,Home Automation
